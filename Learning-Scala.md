@@ -22,7 +22,8 @@ Partial functions only contains case class, which do pattern matching on the mes
 
 
 ### ## Asynchronous messages
-`sender ! Response( s" ShapesDrawingActor: $ s drawn")   '
+! is an asynchronous message. 
+`sender ! Response( s" ShapesDrawingActor: $ s drawn")   '  // This is infix notion , because operator ! is between object and message
 'sender.!( Response( s" ShapesDrawingActor: $ s drawn"))  `
 
 Traits.
