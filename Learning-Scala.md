@@ -22,8 +22,8 @@ Partial functions only contains case class, which do pattern matching on the mes
 
 
 ### ## Asynchronous messages
-`sender ! Response( s" ShapesDrawingActor: $ s drawn")    
- sender.!( Response( s" ShapesDrawingActor: $ s drawn"))  `
+`sender ! Response( s" ShapesDrawingActor: $ s drawn")        
+   sender.!( Response( s" ShapesDrawingActor: $ s drawn"))  `
 
 Traits.
 Partial functions
