@@ -11,6 +11,15 @@ Higher order function. Function that takes function as arg.
 
 Options is a type that dosnt hold another type.
 
+**## **Partial Functions ****
+Partial functions takes an argument of type any and returns a Unit.
+PartialFunction[ Any, Unit]
+Partial functions only contains case class, which do pattern matching on the messages passed to the function.
+def receive = { case first_pattern = > first_pattern_expressions case second_pattern = > second_pattern_expressions }
+
+
+
+
 Traits.
 Partial functions
 Seq, maps,
