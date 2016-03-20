@@ -16,8 +16,8 @@ Partial functions takes an argument of type any and returns a Unit.
 PartialFunction[ Any, Unit]
 Partial functions only contains case class, which do pattern matching on the messages passed to the function.
 `    def receive = { `
-        `case first_pattern = > first_pattern_expressions `
-        `case second_pattern = > second_pattern_expressions `
+        `case first_pattern = > first_pattern_expressions   `
+        `case second_pattern = > second_pattern_expressions   `
     `}`
 
 
