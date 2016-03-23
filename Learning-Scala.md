@@ -29,3 +29,6 @@ Partial functions only contains case class, which do pattern matching on the mes
 Traits.
 Partial functions
 Seq, maps,
+
+#### #########  OPTIONS 
+Options is a abstract class, with two implementations. Some and None.
