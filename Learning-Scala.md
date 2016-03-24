@@ -33,4 +33,17 @@ Seq, maps,
 #### #########  OPTIONS 
 Options is a abstract class, with two implementations. Some and None.
 
-///////In scala package name dosnt need to match the directory structure
+/////// Packaging
+In scala package name dosnt need to match the directory structure
+import java.io.File_  // Import all the types. * cannot be used as in Java, since in scala * is a method name.
+You can place imports anywhere in your code. so you can scope their visibility where they are needed.
+
+
+////Type Inference
+/*        Source   https://twitter.github.io/scala_school/type-basics.html   */ 
+Types in Scala
+Scala’s powerful type system allows for very rich expression. Some of its chief features are:
+**parametric polymorphism** roughly, generic programming
+**(local) type inference** roughly, why you needn’t say val i: Int = 12: Int
+**existential quantification** roughly, defining something for some unnamed type
+**views** roughly, “castability” of values of one type to another
