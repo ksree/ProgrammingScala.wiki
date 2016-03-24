@@ -32,3 +32,5 @@ Seq, maps,
 
 #### #########  OPTIONS 
 Options is a abstract class, with two implementations. Some and None.
+
+///////In scala package name dosnt need to match the directory structure
