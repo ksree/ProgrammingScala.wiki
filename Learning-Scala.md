@@ -54,6 +54,8 @@ Scala’s powerful type system allows for very rich expression. Some of its chie
 
 ## ### **Variance**
 	Meaning	Scala notation
-covariant	C[T’] is a subclass of C[T]	[+T]
-contravariant	C[T] is a subclass of C[T’]	[-T]
-invariant	C[T] and C[T’] are not related	[T]
+**covariant	**C[T’] is a subclass of C[T]	[+T]
+**contravariant	**C[T] is a subclass of C[T’]	[-T]
+**invariant	**C[T] and C[T’] are not related	[T]
+
+So functions are contravariant in their parameter types and covariant in their return types.
