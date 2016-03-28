@@ -62,3 +62,7 @@ Scala’s powerful type system allows for very rich expression. Some of its chie
 
 
 So functions are contravariant in their parameter types and covariant in their return types.
+
+
+################## Scala no argument funtions ###########
+Omit paranthesis for no argument functions that have no side effects, when method performs side effects then paranthesis are added, this is to caution the users that the mutation may occur.
