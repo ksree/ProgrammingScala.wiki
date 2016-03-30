@@ -88,5 +88,7 @@ Currying transforms a function taking multiple argument list into series of func
 ##############Sequence is not immutable ####################
 
 scala.collection  // Basic collections are neither mutable or immutable. They just provide functionality.
+
 scala.collection.immutable
+
 scala.collection.mutable
