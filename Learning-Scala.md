@@ -83,3 +83,10 @@ When the function calls itself and the call is the final(tail) operation it does
 
 ##################Curryging ###########
 Currying transforms a function taking multiple argument list into series of functions taking single arguments.
+
+
+##############Sequence is not immutable ####################
+
+scala.collection  // Basic collections are neither mutable or immutable. They just provide functionality.
+scala.collection.immutable
+scala.collection.mutable
