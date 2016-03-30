@@ -75,4 +75,6 @@ The popular Map/Reduce computing paradigm uses this concept to tackle large comp
 
 ########################### Partially applied functions #####################
 A function with multiple arguments, you can create a new function by omitting one or more of the trailing argument list .This is called partially applied functions.
+############################## Partial functions ##################
+partial functions take a single argument of some type , but is not defined for all the values of that type.
 
