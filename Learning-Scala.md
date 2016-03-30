@@ -80,3 +80,6 @@ partial functions take a single argument of some type , but is not defined for a
 
 #################Tail call recursions #################
 When the function calls itself and the call is the final(tail) operation it does.
+
+##################Curryging ###########
+Currying transforms a function taking multiple argument list into series of functions taking single arguments.
