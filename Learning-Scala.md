@@ -78,3 +78,5 @@ A function with multiple arguments, you can create a new function by omitting on
 ############################## Partial functions ##################
 partial functions take a single argument of some type , but is not defined for all the values of that type.
 
+#################Tail call recursions #################
+When the function calls itself and the call is the final(tail) operation it does.
