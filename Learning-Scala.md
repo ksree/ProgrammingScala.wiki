@@ -66,7 +66,7 @@ So functions are contravariant in their parameter types and covariant in their r
 
 ################## Scala no argument funtions ###########
 Omit paranthesis for no argument functions that have no side effects, when method performs side effects then paranthesis are added, this is to caution the users that the mutation may occur.
-
+Functions that use other functions as arguments and or return types are called  higher order functions.
 #################### Functions first-class ##################
 Functions are first class in scala, meaning that they can not just be declared or invoked but can be used in every segment of the language just as any other data type.
 . A first-class function may, as with other data types, be created in literal form without ever having been assigned an identifier; be stored in a container such as a value, variable, or data structure; and be used as a parameter to another function or used as the return value from another function.
