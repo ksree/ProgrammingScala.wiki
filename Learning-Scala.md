@@ -74,5 +74,5 @@ reduce take  function parameter, and uses it to reduce a collection of items to 
 The popular Map/Reduce computing paradigm uses this concept to tackle large computing challenges, by mapping the computation across a range of distributed nodes and reducing their results back to a meaningful size.
 
 ########################### Partially applied functions #####################
-A function with multiple arguments, you can create a new function by omitting one or more arguments form the function.This is called partially applied functions.
+A function with multiple arguments, you can create a new function by omitting one or more of the trailing argument list .This is called partially applied functions.
 
