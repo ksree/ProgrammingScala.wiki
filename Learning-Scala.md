@@ -69,4 +69,10 @@ Omit paranthesis for no argument functions that have no side effects, when metho
 Functions that use other functions as arguments and or return types are called  higher order functions.
 #################### Functions first-class ##################
 Functions are first class in scala, meaning that they can not just be declared or invoked but can be used in every segment of the language just as any other data type.
-. A first-class function may, as with other data types, be created in literal form without ever having been assigned an identifier; be stored in a container such as a value, variable, or data structure; and be used as a parameter to another function or used as the return value from another function.
+. A first-class function may, as with other data types, be created in literal form without ever having been assigned an identifier; be stored in a container such as a value, variable, or data structure; and be used as a parameter to another function or used as the return value from another function. eg - map() or reduce()
+reduce take  function parameter, and uses it to reduce a collection of items to a single item
+The popular Map/Reduce computing paradigm uses this concept to tackle large computing challenges, by mapping the computation across a range of distributed nodes and reducing their results back to a meaningful size.
+
+########################### Partially applied functions #####################
+A function with multiple arguments, you can create a new function by omitting one or more arguments form the function.This is called partially applied functions.
+
