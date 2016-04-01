@@ -106,3 +106,4 @@ Objects are singleton and are declared with object.
 
 To avoid derived classes to be created from a class, prefix final.
 
+Use abstract to prevent instantiation of the class, such as when it contains or inherits member declarations without providing concrete definitions for them.
