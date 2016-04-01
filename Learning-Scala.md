@@ -96,3 +96,5 @@ scala.collection.mutable
 #################OOP In scala ########################
 Scala promotes is using functional programming in small and oop in large.
 Using functional programming for implementing algorithms,manipulating data and  managing state in a principle way is the best way to minimizing bugs and amount of code we write.
+
+On the other hand scalas OO model provides tool for creating composable, resusable modules which are essential for large applications.
