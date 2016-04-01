@@ -100,4 +100,9 @@ Using functional programming for implementing algorithms,manipulating data and  
 On the other hand scalas OO model provides tool for creating composable, resusable modules which are essential for large applications.
 
 ### Classes and Object
+Classes are declared with key word class.
+
+Objects are singleton and are declared with object.
+
+To avoid derived classes to be created from a class, prefix final.
 
