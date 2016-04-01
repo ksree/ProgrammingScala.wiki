@@ -79,6 +79,9 @@ A function with multiple arguments, you can create a new function by omitting on
 partial functions take a single argument of some type , but is not defined for all the values of that type.
 http://blog.bruchez.name/2011/10/scala-partial-functions-without-phd.html
 
+Seq, Set or Map is actually a partial function
+
+The PartialFunction trait supports the lift method, which converts the partial function to a normal function
 
 #################Tail call recursions #################
 When the function calls itself and the call is the final(tail) operation it does.
