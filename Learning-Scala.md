@@ -93,4 +93,6 @@ scala.collection.immutable
 
 scala.collection.mutable
 
-#################OOP In scala
+#################OOP In scala ########################
+Scala promotes is using functional programming in small and oop in large.
+Using functional programming for implementing algorithms,manipulating data and  managing state in a principle way is the best way to minimizing bugs and amount of code we write.
