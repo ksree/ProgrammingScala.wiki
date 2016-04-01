@@ -92,3 +92,5 @@ scala.collection  // Basic collections are neither mutable or immutable. They ju
 scala.collection.immutable
 
 scala.collection.mutable
+
+#################OOP In scala
