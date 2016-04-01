@@ -123,7 +123,7 @@ All reference types are subtypes of AnyRef  -- These are instantiated using new
 All value types are subtypes of AnyVal
 value types are : Short, Int, Long, Float,Double, Boolean, Char, Byte , Unit -- instances are stored on the stack.
 
-Unit behaves like a zero tupe. Hence ()
+Unit behaves like a Zero tupe. Hence ()
 
 
 
