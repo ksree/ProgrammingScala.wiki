@@ -113,3 +113,17 @@ Objects are singleton and are declared with object.
 To avoid derived classes to be created from a class, prefix final.
 
 Use abstract to prevent instantiation of the class, such as when it contains or inherits member declarations without providing concrete definitions for them.
+
+Method usually refers to function that is tied to an instance.
+
+If an object and class have the same name are if they are defined in the same file, then they are called companions.
+For Case classes, the compiler automatically creates companion for you.
+
+All reference types are subtypes of AnyRef  -- These are instantiated using new
+All value types are subtypes of AnyVal
+value types are : Short, Int, Long, Float,Double, Boolean, Char, Byte , Unit -- instances are stored on the stack.
+
+Unit behaves like a zero tupe. Hence ()
+
+
+
