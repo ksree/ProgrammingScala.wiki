@@ -77,6 +77,8 @@ The popular Map/Reduce computing paradigm uses this concept to tackle large comp
 A function with multiple arguments, you can create a new function by omitting one or more of the trailing argument list .This is called partially applied functions.
 ############################## Partial functions ##################
 partial functions take a single argument of some type , but is not defined for all the values of that type.
+http://blog.bruchez.name/2011/10/scala-partial-functions-without-phd.html
+
 
 #################Tail call recursions #################
 When the function calls itself and the call is the final(tail) operation it does.
