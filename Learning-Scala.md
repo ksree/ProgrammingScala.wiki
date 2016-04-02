@@ -130,5 +130,6 @@ Primary constructor is the entire body of the class
 
 Any parameters that the constructor require are listed after the class name.
 
-
+#################Case class
+We can derive a case class from a non case class and vice versa. But we cannot derive a case class from another.This is because the auto generated implementations of toString, equals ,and hasCode,do not work properly for subClasses, meaning that they ingnore the possiblity that the instance could be a derived type of the case class type.
 
