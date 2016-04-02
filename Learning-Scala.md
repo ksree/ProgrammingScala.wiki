@@ -125,5 +125,10 @@ value types are : Short, Int, Long, Float,Double, Boolean, Char, Byte , Unit -- 
 
 Unit behaves like a Zero tupe. Hence ()
 
+###########Constructors in Scala
+Primary constructor is the entire body of the class
+
+Any parameters that the constructor require are listed after the class name.
+
 
 
