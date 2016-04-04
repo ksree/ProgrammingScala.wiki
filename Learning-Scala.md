@@ -165,3 +165,6 @@ Null is a subclass of all reference Types.
 
 Equal and == operators:
 both checks the equality on the value and NOT the reference.
+
+The eq and ne Methods:
+The eq and ne Methods tests for reference equality. That is obj1 and obj2 are equal if they both point to the same location in memory.
