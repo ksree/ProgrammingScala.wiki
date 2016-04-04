@@ -155,3 +155,6 @@ T          T                  Invariant.cannt substitute Y[Tsup] or y[Tsub] or Y
 List[T]  is a Covariant
 
 Best example of Contravariant is set of traits FunctionN, such as scala.Function2 where N is between 0 to 22
+
+Scala Function2:
+trait Function[-T1, -T2, +R]
