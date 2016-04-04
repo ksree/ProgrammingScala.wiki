@@ -146,5 +146,6 @@ Case class provide convinient domain types, with pattern matching and decomposit
 List is a covariant type.
 
 Scala     Java      
-+T        ? extends T
--T        ? super T
++T        ? extends T         Covariant
+
+-T        ? super T           Contravariant
