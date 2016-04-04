@@ -142,3 +142,6 @@ Case class provide convinient domain types, with pattern matching and decomposit
 3. When subclassing seems the right approach , consider partitioning behaviours into traits and mix in those traits instead.
 4. Never split logical state accross parent-child type boundaries.
 
+########## Covariant & Contravariatn
+List is a covariant type.
+
