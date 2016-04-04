@@ -149,3 +149,5 @@ Scala     Java
 +T        ? extends T         Covariant
 
 -T        ? super T           Contravariant
+
+T          T                  Invariant.cannt substitute Y[Tsup] or y[Tsub] or Y[T]
