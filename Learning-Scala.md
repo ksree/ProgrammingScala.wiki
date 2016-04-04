@@ -162,3 +162,6 @@ trait Function[-T1, -T2, +R] extends AnyRef
 Scala Types:
 Noting is a subclass of all other types. Value types and Reference Types.
 Null is a subclass of all reference Types.
+
+Equal and == operators:
+both checks the equality on the value and NOT the reference.
