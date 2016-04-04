@@ -134,3 +134,11 @@ Any parameters that the constructor require are listed after the class name.
 We can derive a case class from a non case class and vice versa. But we cannot derive a case class from another.This is because the auto generated implementations of toString, equals ,and hasCode,do not work properly for subClasses, meaning that they ingnore the possiblity that the instance could be a derived type of the case class type.
 Case class provide convinient domain types, with pattern matching and decomposition of instances of these types.Supporting inheritance hierarchies is not their purpose.
 
+##############Inheritance Rules
+1. Abstract base class or traits is subclassed one level by a concrete class or a case class.
+2 Concrete classes are never subclassed, except 
+            a. Classes that mix in other behaviours defined in traits.
+            b. Test only version to perform unit testing.
+3. When subclassing seems the right approach , consider partitioning behaviours into traits and mix in those traits instead.
+4. Never split logical state accross parent-child type boundaries.
+
