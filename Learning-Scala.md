@@ -158,3 +158,7 @@ Best example of Contravariant is set of traits FunctionN, such as scala.Function
 
 Scala Function2:
 trait Function[-T1, -T2, +R] extends AnyRef
+
+Scala Types:
+Noting is a subclass of all other types. Value types and Reference Types.
+Null is a subclass of all reference Types.
