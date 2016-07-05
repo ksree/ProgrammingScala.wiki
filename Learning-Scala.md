@@ -177,7 +177,9 @@ http://stackoverflow.com/questions/1446419/how-do-you-know-when-to-use-fold-left
 
 List(1,2,3).foldRight(0)(_ + _)  Would reduce to the bellow, here _.1 is accumulator and _.2 is the list value
 1 + List(2,3).foldRight(0)(_+_) 
+
      2 + List(3).foldRight(0)(_+_)
+
          3 + 0
 
 List(1,2,3).foldLeft(0)(_+_) Would reduce to the bellow .
