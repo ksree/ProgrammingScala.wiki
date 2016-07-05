@@ -170,3 +170,15 @@ both checks the equality on the value and NOT the reference.
 
 The eq and ne Methods:
 The eq and ne Methods tests for reference equality. That is obj1 and obj2 are equal if they both point to the same location in memory.
+
+
+Reduce Left vs Reduce Right:
+http://stackoverflow.com/questions/1446419/how-do-you-know-when-to-use-fold-left-and-when-to-use-fold-right
+
+List(1,2,3).foldRight(0)(_ + _)  Would reduce to the bellow, here _.1 is accumulator and _.2 is the list value
+1 + List(2,3).foldRight(0)(_+_) 
+     2 + List(3).foldRight(0)(_+_)
+         3 + 0
+
+List(1,2,3).foldLeft(0)(_+_) Would reduce to the bellow .
+(((0 + 1) + 2) + 3)
