@@ -1,0 +1,1 @@
+FP -> pure functions are  modular. Makes it easier to test , reuse, parallelize.
